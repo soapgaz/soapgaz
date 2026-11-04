@@ -1,4 +1,6 @@
 <div align="center"> guys i'm so damn sorry i can't help with supporter if you whisper me, i am literally party leader in EVERY single server. i have a party with 129/130 people oh my go
+<div align="center">  <img width="235" height="240" alt="image" src="https://github.com/user-attachments/assets/e12f2f7a-3dcb-4bf7-a9d6-cbd361dc9e84" />
+<div align="center"> holy fucking shit
 <div align="center">i go by callie, moonie, marc, hound or si!!
 <div align="center">
 <div align="center"> I LOVE MY PARTNERS TWIX, RILEY, PRICEY AND STEVEN! 
