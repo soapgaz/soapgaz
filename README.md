@@ -16,10 +16,10 @@
   <img width="234" height="81" alt="Simon" src="https://github.com/user-attachments/assets/24b9b6b3-9d99-4d67-ac0a-a3d6172cb44e">
 </picture>
 <br /><br />
-text  ·  text  ·  text<br />
-text  ·  text  ·  text<br />
-text  ·  text<br />
-text
+callie / si / hound  ·  it she he  · apagender <br />
+osdd-1b system  ·  bpd ocd audhd  ·  simon riley irl <br />
+taken  ·   taken < twix , riley , steven , pricey 3 <br />
+i ♡ my friends maka , gwen , reggi , ducks
 <br /><br />
 <a href="https://example.com" title="link">link</a>
   <a href="https://example.com" title="link">link</a>
