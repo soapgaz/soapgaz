@@ -29,10 +29,5 @@ text
 
 
 
-i love my gf @frix6x so so so much. i love her with every bone in my body, she is the love of my life and has proven time and time again how truly amazing she is, how pure-hearted and beautiful she is inside and out. i love my future wife <3
-<img width="2000" height="2000" alt="image" src="https://github.com/user-attachments/assets/638a0b04-fc1d-4570-8d84-7a1865a86dff" />
-
-
-
 
 
