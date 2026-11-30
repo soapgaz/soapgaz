@@ -17,8 +17,11 @@
 </picture>
 <br /><br />
 callie / si / hound  ·  it she he  · apagender <br />
+ <br /><br /> 
 osdd-1b system  ·  bpd ocd audhd  ·  simon riley irl <br />
+<br /><br />
 taken  ·   taken < twix , riley , steven , pricey 3 <br />
+<br /><br />
 i ♡ my friends maka , gwen , reggi , ducks
 <br /><br />
 <a href="https://soapgaz.straw.page" title="strawpage">strawpage</a>
