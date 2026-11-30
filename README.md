@@ -29,7 +29,7 @@ i ♡ my friends  <a href="https://github.com/vladzej" title="maka">maka</a> ,  
 <br clear="left" />
 <p align="center"> me n my wife <3
   <p align="center">
-<img width="439" height="402" alt="EVEN_MORE_UPDATED_MY_WIFE" src="https://github.com/user-attachments/assets/a5605d05-1527-4107-989e-e97d35240d8c" /> <img width="438" height="390" alt="EVEN_MORE_UPDATED_ME_WIFE_OF_MY_WIFE" src="https://github.com/user-attachments/assets/eba6f83d-db8e-4805-942d-996e78e1e68a" />
+<img width="200" height="200" alt="EVEN_MORE_UPDATED_MY_WIFE" src="https://github.com/user-attachments/assets/a5605d05-1527-4107-989e-e97d35240d8c" /><img width="200" height="200" alt="EVEN_MORE_UPDATED_ME_WIFE_OF_MY_WIFE" src="https://github.com/user-attachments/assets/eba6f83d-db8e-4805-942d-996e78e1e68a" />
 
 
 
