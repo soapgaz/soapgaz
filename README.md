@@ -21,11 +21,12 @@ osdd-1b system  ·  bpd ocd audhd  ·  simon riley irl <br />
 taken  ·   taken < twix , riley , steven , pricey 3 <br />
 i ♡ my friends maka , gwen , reggi , ducks
 <br /><br />
-<a href="https://example.com" title="link">link</a>
-  <a href="https://example.com" title="link">link</a>
-  <a href="https://example.com" title="link">link</a>
+<a href="https://soapgaz.straw.page" title="strawpage">strawpage</a>
+  <a href="https://pronouns.cc/@soapgaz" title="prns cc">prnscc</a>
+  <a href="https://soapgaz.atabook.org" title="ata">ata</a>
 </p>
 <br clear="left" />
+
 
 
 
