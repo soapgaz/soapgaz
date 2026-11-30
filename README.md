@@ -1,8 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="PASTE_DARK_MODE_BANNER_URL_HERE">
-    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/798b2c5b-ae42-479a-8fcb-5db77233bd41">
-    <img width="1148" height="217" alt="banner" src="https://github.com/user-attachments/assets/798b2c5b-ae42-479a-8fcb-5db77233bd41">
+   <img width="1148" height="217" alt="image" src="https://github.com/user-attachments/assets/c8a59f7b-2725-49d3-bc21-37578fae5c4f" />
+
   </picture>
 </p>
 
@@ -11,9 +10,8 @@
 <p align="center">
 <br /><br />
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="PASTE_DARK_MODE_SIMON_URL_HERE">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/24b9b6b3-9d99-4d67-ac0a-a3d6172cb44e">
-  <img width="234" height="81" alt="Simon" src="https://github.com/user-attachments/assets/24b9b6b3-9d99-4d67-ac0a-a3d6172cb44e">
+  <img width="234" height="81" alt="image" src="https://github.com/user-attachments/assets/e720a8cf-0212-40a1-92a6-8a3e2b2951d7" />
+
 </picture>
 <br /><br />
 callie / si / hound  ·  it she he  · apagender <br />
