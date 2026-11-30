@@ -18,7 +18,7 @@ callie / si / hound  ·  it she he  · apagender <br />
  <br /><br /> 
 osdd-1b system  ·  bpd ocd audhd  ·  simon riley irl <br />
 <br /><br />
-taken  ·   < <a href="https://frix6x.straw.page" title="twix">twix</a> ,  <a href="https://rhinestoneyes.straw.page" title="riley">riley</a> , steven , pricey 3 <br />
+taken  ·   < <a href="https://github.com/frix6x" title="twix">twix</a> ,  <a href="https://github.com/rhinestoneyes" title="riley">riley</a> , steven , pricey 3 <br />
 <br /><br />
 i ♡ my friends  <a href="https://github.com/vladzej" title="maka">maka</a> ,  <a href="https://github.com/gwenster" title="gwen">gwen</a> ,  <a href="https://github.com/cashreggister" title="reggi">reggi</a> ,  <a href="https://github.com/duckseatbreadse" title="ducks">ducks</a>
 <br /><br />
