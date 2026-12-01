@@ -29,9 +29,9 @@ i ♡ my friends  <a href="https://github.com/vladzej" title="maka">maka</a> ,  
 <br clear="left" />
 
 <p align="center">
- <img width="339" height="44" alt="image" src="https://github.com/user-attachments/assets/4f1af72c-4d3b-4b95-a045-c97d0d2093b8" />
  <img width="428" height="34" alt="image" src="https://github.com/user-attachments/assets/bab61605-dc7a-4aec-b70f-190c0f53d7b9" />
  <img width="453" height="36" alt="image" src="https://github.com/user-attachments/assets/afef36b4-6610-43d9-b1e9-bf70b2fea68a" />
+  <img width="339" height="44" alt="image" src="https://github.com/user-attachments/assets/4f1af72c-4d3b-4b95-a045-c97d0d2093b8" />
 
 
  
