@@ -1,4 +1,6 @@
 <p align="center">
+  cod fandom dni. only people i have added can interact. i got death threats for 4 days straight and told i should be raped because of having mw4 dni and that i do not like seeing cod skins in maid dresses. do NOT interact otherwise. i hate all of you. i hate this fucking fandom
+<p align="center">
   <picture>
    <img width="1148" height="217" alt="image" src="https://github.com/user-attachments/assets/c8a59f7b-2725-49d3-bc21-37578fae5c4f" />
 
