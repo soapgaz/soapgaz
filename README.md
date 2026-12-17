@@ -22,7 +22,7 @@ sign my <a href="https://colormytree.me/2026/01KCN4Z29NSEC3AQ3K01EF19TX" title="
 <br /><br />
 callie / si / hound  ·  it she he  · apagender <br />
  <br /><br /> 
-osdd-1b system  ·  bpd ocd audhd  ·  simon riley irl <br />
+DID system  ·  bpd ocd audhd  ·  simon riley irl <br />
 <br /><br />
 taken  ·   < <a href="https://github.com/frix6x" title="twix">twix</a> ,  <a href="https://github.com/rhinestoneyes" title="riley">riley</a> , steven , pricey 3 <br />
 <br /><br />
