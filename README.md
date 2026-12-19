@@ -1,4 +1,8 @@
 <p align="center">
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/e71cc8e9-13ac-450a-a103-bcb362be2509" />
+
+
+<p align="center">
   cod fandom dni. only people i have added can interact. i got death threats for 4 days straight and told i should be raped because of having mw4 dni and that i do not like seeing cod skins in maid dresses. do NOT interact otherwise. i hate all of you. i hate this fucking fandom
 <p align="center">
   the "cod yumes dni" is mainly because i am a loose introject of call of duty myself, (look it up if you do not know what that is) and i do not feel allll too comfortable seeing that kind of stuff! it's no hate against yumeshippers at all (hell, i yumeship with steven grant + sportarobbie) i just don't feel all too comfortable. sorry!
