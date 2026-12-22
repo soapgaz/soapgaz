@@ -1,4 +1,6 @@
 <p align="center">
+  SIMON RILEY IRLS DNIIII MY GODDDD. im sorry you all make me incredibly uncomfortable
+<p align="center">
 <img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/e71cc8e9-13ac-450a-a103-bcb362be2509" />
 
 
