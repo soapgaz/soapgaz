@@ -45,6 +45,12 @@ i ♡ my friends  <a href="https://github.com/vladzej" title="maka">maka</a> ,  
  <img width="453" height="36" alt="image" src="https://github.com/user-attachments/assets/afef36b4-6610-43d9-b1e9-bf70b2fea68a" />
   <img width="339" height="44" alt="image" src="https://github.com/user-attachments/assets/4f1af72c-4d3b-4b95-a045-c97d0d2093b8" />
   <img width="257" height="26" alt="image" src="https://github.com/user-attachments/assets/76db1f6b-003f-4755-a137-94dcdb89bf95" />
+  <img width="297" height="37" alt="image" src="https://github.com/user-attachments/assets/92589ea0-2d1a-4485-902a-e1de4fb1f975" />
+  <img width="181" height="21" alt="image" src="https://github.com/user-attachments/assets/4588cbb9-9758-4ecd-b167-3763f6cdddf5" />
+  <img width="323" height="24" alt="image" src="https://github.com/user-attachments/assets/b55cc1c2-7968-4962-a5b2-58872d1c4ee2" />
+
+
+
 
 
 
