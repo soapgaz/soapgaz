@@ -24,8 +24,6 @@
 
 </picture>
 <br /><br />
-sign my <a href="https://colormytree.me/2026/01KCN4Z29NSEC3AQ3K01EF19TX" title="tree!">tree</a> !!
-<br /><br />
 callie / si / hound  ·  it she he  · apagender <br />
  <br /><br /> 
 DID system  ·  bpd ocd audhd  ·  simon riley irl <br />
